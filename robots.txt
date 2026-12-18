@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sodiq-webdev.pages.dev/sitemap.xml
